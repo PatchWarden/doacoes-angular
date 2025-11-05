@@ -1,0 +1,7 @@
+.hero { text-align:center; margin: 24px 0 12px; }
+.sobre-container { max-width: 1024px; margin: 0 auto; padding: 16px; }
+.cards { display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin: 16px 0;}
+.card { background:#fff; border:1px solid #eee; border-radius:12px; padding:16px; box-shadow:0 2px 6px rgba(0,0,0,.04); }
+.como-funciona { background:#fdecec; border:1px solid #f7caca; border-radius:12px; padding:16px; }
+.contato ul { list-style:none; padding:0; display:grid; gap:8px; }
+.btn { display:inline-block; padding:10px 14px; border-radius:10px; border:1px solid #ddd; text-decoration:none; }
